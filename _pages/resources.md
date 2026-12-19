@@ -10,7 +10,7 @@ last_updated: 2026-12-19
 
 A curated list of 89 benchmarks, datasets and studies for measuring how well vision-language models (and multimodal AI generally) handle cultural and geographic diversity: image, video, text-to-image and text-to-video. I maintain this page as the field moves; it accompanies my post [Why Vision-Language Models Fail Outside the West](/blog/why-vlms-fail-outside-the-west/).
 
-Every entry was checked against its paper, the venue proceedings and its dataset page; the last full check was on 17 September 2026. Entries are newest first within each section. Data notes: *Data gated* means a Hugging Face access agreement, *Data on request* means a form or email to the authors, *Data coming soon* means the authors have announced a release, and *No public data found* means no release could be located.
+Every entry was checked against its paper, the venue proceedings and its dataset page; the last full check was on 17 September 2026, and the venues of preprints were rechecked on 19 December 2026. Entries are newest first within each section. Data notes: *Data gated* means a Hugging Face access agreement, *Data on request* means a form or email to the authors, *Data coming soon* means the authors have announced a release, and *No public data found* means no release could be located.
 
 The same list is on GitHub as [awesome-cultural-vlm](https://github.com/buraksatar/awesome-cultural-vlm), which is where to send additions and corrections. You can also [email me](mailto:buraks@smu.edu.sg).
 
