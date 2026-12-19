@@ -56,7 +56,7 @@
         <li class="author__desktop">{% include icon.html name="location" %}<span class="icon-pad-left" itemprop="homeLocation">{{ author.location }}</span></li>
       {% endif %}
       {% if author.employer %}
-        <li class="author__desktop">{% include icon.html name="building" %}<span class="icon-pad-left" itemprop="worksFor">{{ author.employer }}</span></li>
+        <li class="author__desktop"><a href="{{ site.data.profile.works_for[0].url }}">{% include icon.html name="building" %}<span class="icon-pad-left" itemprop="worksFor">{{ author.employer }}</span></a></li>
       {% endif %}
       {% if author.uri %}
         <li><a href="{{ author.uri }}">{% include icon.html name="link" %}<span class="icon-pad-left">{{ site.data.ui-text[site.locale].website_label | default: "Website" }}</span></a></li>

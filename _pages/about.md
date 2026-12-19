@@ -37,7 +37,7 @@ I build tests that vision-language models fail. When a model describes a festiva
 
 Before SMU I spent five years at Nanyang Technological University (NTU) and A\*STAR's Institute for Infocomm Research on an A\*STAR SINGA scholarship, working on semantic, debiased and moment-level text-video retrieval. I grew up in Bursa (Türkiye), studied on exchange in Siena and Naples (Italy), worked in Valencia (Spain) and Istanbul (Türkiye), and have lived in Singapore since 2020. I have often been the person in the room who does not get the reference. The difference is that I knew it. The models I test do not. [More about how I got here &rarr;](/about/)
 
-My PhD thesis, *Towards Semantic, Debiased and Moment Video Retrieval with Multi-modal Features*, was supervised by [Prof Joo-Hwee Lim](https://scholar.google.com/citations?user=BjEDX4EAAAAJ&hl=en), [Dr Hongyuan Zhu](https://hongyuanzhu.github.io/) and [Prof Hanwang Zhang](https://scholar.google.com.sg/citations?user=YG0DFyYAAAAJ&hl=en). During it I spent three months with [Dr Michael Wray](https://mwray.github.io/) in Dima Damen's group at the University of Bristol. My master's, on vehicle detection, was supervised by [Prof Ahmet Emir Dirik](https://scholar.google.com/citations?user=cfgcBIEAAAAJ&hl=tr) at Uludağ University.
+My PhD thesis, *Towards Semantic, Debiased and Moment Video Retrieval with Multi-modal Features*, was supervised by [Prof Joo-Hwee Lim](https://scholar.google.com/citations?user=BjEDX4EAAAAJ&hl=en), [Dr Hongyuan Zhu](https://hongyuanzhu.github.io/) and [Prof Hanwang Zhang](https://scholar.google.com.sg/citations?user=YG0DFyYAAAAJ&hl=en). During it I spent three months with [Dr Michael Wray](https://mwray.github.io/) in Dima Damen's group at the University of Bristol, UK. My master's, on vehicle detection, was supervised by [Prof Ahmet Emir Dirik](https://scholar.google.com/citations?user=cfgcBIEAAAAJ&hl=tr) at Uludağ University, Bursa (Türkiye).
 
 ## What I work on
 
@@ -53,11 +53,11 @@ My PhD thesis, *Towards Semantic, Debiased and Moment Video Retrieval with Multi
       Published and in-progress counted separately, so a theme with one paper out
       and three in the pipeline does not read as four published papers.
 
-      The published count says "published" rather than "paper": "1 paper, 1 in
-      progress" reads as though the single paper is the in-progress one.
+      The count says "papers", not "published": the published status also
+      covers arXiv preprints, challenge reports and extended abstracts.
     {%- endcomment -%}
     {%- if done.size > 0 or wip > 0 %} <span class="pub__note">
-      {%- if done.size > 0 %}{{ done.size }} published{% endif -%}
+      {%- if done.size > 0 %}{{ done.size }} {% if done.size == 1 %}paper{% else %}papers{% endif %}{% endif -%}
       {%- if done.size > 0 and wip > 0 %} &middot; {% endif -%}
       {%- if wip > 0 %}{{ wip }} in progress{% endif -%}
     </span>{% endif %}
