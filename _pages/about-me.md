@@ -5,7 +5,7 @@ seo_title: "About Burak Satar: how I got here, and what I actually work on"
 permalink: /about/
 redirect_from:
   - /about.html
-last_modified: 2026-10-15
+last_modified: 2026-12-19
 author_profile: true
 excerpt: "Burak Satar: the route from Bursa to Singapore, and a plain-language explanation of research on culturally-aware vision-language models."
 ---
@@ -78,8 +78,9 @@ country. Cultural AI built only by people who visited is the problem, not the fi
 
 ## Elsewhere
 
-I co-run [Turquoise Dot](https://theturquoisedot.github.io/), a meetup for
-Turkish and Turkic researchers and tech professionals in Singapore, and I keep a
+I co-run [The Turquoise Dot](https://turquoisedot.org/), a Turkish Tech and
+Research Community in Singapore. It hosts free deep-tech meetups and connects the
+research and startup communities of Türkiye and Singapore. I also keep a
 [list of cultural VLM resources](/resources/) current as the field moves.
 
 If any of this is useful to you, [email me](mailto:buraks@smu.edu.sg) or

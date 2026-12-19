@@ -1,7 +1,12 @@
 ---
-title: "Cultural Video Corpus Moment Retrieval"
+title: "CMB-Search: Diagnosing Video Corpus Moment Retrieval on Cultural Videos"
 collection: publications
-permalink: /publications/cultural-vcmr/
+# Hidden while the paper is in anonymous review (ARR "no non-anonymous preprint" option).
+# Delete the next line once the metareviews are released.
+published: false
+permalink: /publications/cmb-search/
+redirect_from:
+  - /publications/cultural-vcmr/
 excerpt: "Finding the right cultural moment across a whole corpus of videos, not just inside one clip. Under review for ACL 2027."
 date: 2026-10-01
 venue: "ACL 2027 (under review)"

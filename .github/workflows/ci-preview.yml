@@ -6,6 +6,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: ci-preview
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -42,6 +45,9 @@ jobs:
           git rm -rfq . || true
           [ -d /tmp/out/site ] && cp -r /tmp/out/site . || true
           [ -f /tmp/out/build.log ] && cp /tmp/out/build.log . || true
-          git add -A
-          git commit -q -m "ci preview $GITHUB_SHA"
+          # Only the built site and the log. `git add -A` here also committed
+          # vendor/, _site and .sass-cache, because .gitignore is gone by now.
+          [ -d site ] && git add -f site || true
+          [ -f build.log ] && git add -f build.log || true
+          git commit -q --allow-empty -m "ci preview $GITHUB_SHA"
           git push -f origin ci-preview
