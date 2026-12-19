@@ -48,7 +48,7 @@ See the [full publication list](/publications/) or my [Google Scholar profile](h
 
 ## Academic service & activities
 
-* **Workshop Bid**, a workshop on cultural understanding at CVPR 2027 and ICMR 2027, applied for with AI Singapore, MBZUAI and Oracle
+* **Workshop Organizer**, a workshop on cultural understanding at ACM ICMR 2027; a second workshop bid in preparation for ICCV 2027 or ACM MM 2027
 * **Mentor**, [SEACrowd 2027 Apprentice Program](https://seacrowd.org/apprenticeship), two research projects (leading one, facilitating one)
 * **Registration Chair**, [SSNLP 2026](https://ssnlp2026.github.io/#organizers)
 * **Judge**, Singapore Science and Engineering Fair (SSEF) 2025
