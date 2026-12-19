@@ -49,11 +49,12 @@ See the [full publication list](/publications/) or my [Google Scholar profile](h
 ## Academic service & activities
 
 * **Workshop Bid**, a workshop on cultural understanding at CVPR 2027 and ICMR 2027, applied for with AI Singapore, MBZUAI and Oracle
+* **Mentor**, [SEACrowd 2027 Apprentice Program](https://seacrowd.org/apprenticeship), two research projects (leading one, facilitating one)
 * **Registration Chair**, [SSNLP 2026](https://ssnlp2026.github.io/#organizers)
 * **Judge**, Singapore Science and Engineering Fair (SSEF) 2025
 * Programme Committee member & reviewer: AAAI 2026 and 2027, ACM MM 2026, IEEE Transactions on Artificial Intelligence
 * Volunteer: ACM Web Conference 2024, NeurIPS 2021
-* Co-founder, [The Turquoise Dot](https://turquoisedot.org/), a Turkish Tech and Research Community in Singapore (2025)
+* Co-founder, [The Turquoise Dot](https://turquoisedot.org/), a deep-tech community connecting Türkiye and Singapore (2025)
 * Summer schools: CIFAR DLRL 2022; PAISS 2021 (poster presentation)
 * Teaching and mentoring: see [Teaching](/teaching/)
 

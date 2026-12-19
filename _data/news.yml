@@ -4,6 +4,9 @@
 #   date: short human date, "Mon YYYY" (unambiguous internationally)
 #   text: markdown, one sentence, past tense
 
+- date: "Dec 2026"
+  text: "Mentoring two projects in the [SEACrowd 2027 Apprentice Program](https://seacrowd.org/apprenticeship), leading one and facilitating the other."
+
 - date: "Oct 2026"
   text: "Presented **Cultural Moment Benchmark** as an **oral** at **EMNLP 2026** in Budapest ([photos](https://www.linkedin.com/feed/update/urn:li:activity:7530514553600831488/)); the paper is now in the [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1913/)."
 
@@ -26,7 +29,7 @@
   text: "Served as a Registration Chair for [SSNLP 2026](https://ssnlp2026.github.io/#organizers)."
 
 - date: "Dec 2025"
-  text: "Co-founded [The Turquoise Dot](https://turquoisedot.org/), a Turkish Tech and Research Community in Singapore."
+  text: "Co-founded [The Turquoise Dot](https://turquoisedot.org/), a deep-tech community connecting Türkiye and Singapore."
 
 - date: "Dec 2025"
   text: "Invited talk at [ResearchTrend.AI](https://www.linkedin.com/company/researchtrend-ai/) on **Seeing Culture**."

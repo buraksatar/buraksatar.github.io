@@ -78,9 +78,9 @@ country. Cultural AI built only by people who visited is the problem, not the fi
 
 ## Elsewhere
 
-I co-run [The Turquoise Dot](https://turquoisedot.org/), a Turkish Tech and
-Research Community in Singapore. It hosts free deep-tech meetups and connects the
-research and startup communities of Türkiye and Singapore. I also keep a
+I co-run [The Turquoise Dot](https://turquoisedot.org/), a deep-tech community
+connecting Türkiye and Singapore. It hosts free deep-tech meetups in Singapore
+and links the research and startup communities of the two countries. I also keep a
 [list of cultural VLM resources](/resources/) current as the field moves.
 
 If any of this is useful to you, [email me](mailto:buraks@smu.edu.sg) or
